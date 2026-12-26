@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap for GitHub Pages deployment
+Sitemap: https://minssoji-lab.github.io/cha-motors-export/sitemap.xml
